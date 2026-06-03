@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# Data
+data/
+
+# Cache
+cache/
+
+# Temp
+temp/
